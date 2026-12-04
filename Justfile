@@ -12,7 +12,7 @@ lint:
 
 # Build the image
 build:
-    podman build -t fedora-nix-image:dev .
+    podman build -t bootc-nix-image:dev .
 
 # Run GitHub workflows
 ci:

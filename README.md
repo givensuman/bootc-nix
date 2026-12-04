@@ -1,6 +1,6 @@
-![fedora-nix-image logo](./assets/logo.png)
+![bootc-nix-image logo](./assets/logo.png)
 
-# fedora-nix-image
+# bootc-nix-image
 
 a fedora image configured with nix
 
@@ -11,7 +11,7 @@ This is a `bootc` image, meaning it's meant for live systems (or VMs) rather tha
 You can rebase to it from another `bootc` system with:
 
 ```bash
-sudo bootc switch ghcr.io/givensuman/fedora-nix-image
+sudo bootc switch ghcr.io/givensuman/bootc-nix-image
 ```
 
 although you probably don't want that as this image does not have a graphical environment configured.
@@ -19,7 +19,7 @@ although you probably don't want that as this image does not have a graphical en
 For most uses, this will be a layer in custom images:
 
 ```Dockerfile
-FROM ghcr.io/givensuman/fedora-nix-image
+FROM ghcr.io/givensuman/bootc-nix-image
 
 RUN dnf5 -y install @gnome-desktop
 
@@ -29,7 +29,7 @@ RUN bootc container lint
 or as a build step, using the following exported overlay:
 
 ```Dockerfile
-FROM ghcr.io/givensuman/fedora-nix-image AS nix
+FROM ghcr.io/givensuman/bootc-nix-image AS nix
 FROM quay.io/fedora/fedora-silverblue
 
 COPY --from=nix /usr/share/modules/nix /tmp/modules/nix
