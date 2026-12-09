@@ -1,15 +1,15 @@
 # https://github.com/artifacthub/hub/blob/master/docs/metadata/artifacthub-pkg.yml
 version: v1.0.0
-name: bootcniximage
-alternativeName: bootc-nix-image
-displayName: bootc-nix-image
+name: nix
+alternativeName: bootc-nix
+displayName: bootc-nix
 createdAt: 2000-01-01T00:00:00Z
 description: a bootc image configured with nix
 license: MIT
-homeURL: https://github.com/givensuman/bootc-nix-image
+homeURL: https://github.com/givensuman/bootc-nix
 containersImages:
   - name: bootc
-    image: ghcr.io/givensuman/bootc-nix-image:latest
+    image: ghcr.io/givensuman/bootc-nix:latest
 maintainers:
   - name: Given Suman
     email: givensuman@duck.com
